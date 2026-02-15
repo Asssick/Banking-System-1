@@ -1,0 +1,6 @@
+package bankingsystem;
+
+/** Interface for transaction-capable accounts */
+public interface Transaction {
+    void performTransaction(double amount) throws InvalidTransactionException;
+}
